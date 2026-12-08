@@ -20,6 +20,32 @@ Camel Cashmere Silk blend from [IxCheL Fibre and Yarns](https://ixchel.com.au), 
 
 ![IxChel spinning](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-11-07-ixchel.jpg?raw=true)
 
+# Camel/Silk Blend in "Carnival" from Greenwood Fiberworks: Spinning
+Blend from [Greenwood Fiberworks](https://greenwoodfiberworks.com), a beautiful early Xmas gift from my sister.
+
+![Carnival handspun WIP](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-05-carnival-03.jpg?raw=true)
+
+![Carnival fiber](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-05-carnival-01.jpg?raw=true)
+
+![Carnival fiber](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-05-carnival-02.jpg?raw=true)
+
+# Cloudspun: Memorial Spinning, Knitting
+My catten Cloud died in November 2026.
+
+![Cloud](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-08-catten.jpg?raw=true)\
+This pic was from October 2026. I wrote a [Catten Song (mp3, instrumental, a hair above one minute)](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/catten_song.mp3) for her.
+
+![Cloudspun](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-01-cloudspun.jpg?raw=true)\
+I spun tussah silk (two-ply), but a segment of this skein is tussah/Cloud floof that we'd collected intermittently while furminating Cloud over the course of a year. Even a very floofy catten doesn't produce much floof. It's a little like spinning alpaca: downy, but fragile, with poor elasticity. Cloud was a medium-hair with an exquisitely soft coat, and not much in the way of guard hairs, but the staple length is probably one inch at best. This is a rustic yarn and I'm fine with that.
+
+Here the yarn is drying hung on a rose bush (I know, I know) at the corner of the yard where she liked to doze while I was on the patio writing or spinning or weaving.
+
+![Cloudspun WIP](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-11-29-catspinning.jpg?raw=true)\
+You can see the more "grey"-toned floof sticking out, a bit.
+
+![Cloudknitting](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-07-knitting.jpg?raw=true)\
+So far, knitting the tussah silk in a lace pattern. I haven't yet gotten to the Cloudspun segment of the yarn, but I will get there by and by.
+
 # Double Weave Placemats: Weaving
 Rather cursed double weave in 3/2 cotton - cursed in that I hadn't resolved the shed on this particular counterbalance loom, the Inagaki R-25. The placemats were not intended to "match" pattern-wise.
 
