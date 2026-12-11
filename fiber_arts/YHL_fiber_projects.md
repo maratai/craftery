@@ -8,6 +8,13 @@ Hoping to spin this; fleece obtained from a semi-local farmer.
 
 Here it's been washed and carded (cotton cards).
 
+# Alpaca: plain weave (ish) blanket
+Plain weave WIP on a Saori Piccolo.
+
+![Saori Piccolo](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-11-piccolo-04.jpg?raw=true)
+
+![weaving WIP](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-11-piccolo-03.jpg?raw=true)
+
 # Alpaca/Silk Blend: Dyeing and Spinning
 An experiment dyeing some alpaca (processed from raw) and tussah silk that I'd carded together on cotton hand cards. [Dharma Trading Co.](https://www.dharmatrading.com) Procion MX (fiber-reactive) using the "vinegar" method. I think I'd rather try combing next, and acid dyes actually intended for use on protein fibers, but interesting results! Spun on an Ashford Traditional.
 
