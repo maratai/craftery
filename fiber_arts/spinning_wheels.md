@@ -148,6 +148,8 @@ I long for one really nice "traditional"-style Saxony wheel (a [Kromski Polonais
 
 I see that [Lendrum Wheels](https://lendrumwheels.ca/) (Canada) has risen from the ashes, so I will keep an eye out if they start producing Saxony wheels again! I've heard such good things, especially if the Very Fast Flyer becomes available again.
 
+With a larger budget, I'd consider saving toward a [Spinolution](https://spinolution.com/) [Queen Bee](https://spinolution.com/products/queen-bee-spinning-wheel) as a travel wheel with high ratios for spinning cobweb.
+
 At the local fiber guild, I recently had the opportunity to try spinning on a [Majacraft](https://www.majacraft.co.nz) [Suzie](https://www.majacraft.co.nz/?page_id=63), an absolutely beautiful treadling experience. If wishes were wheels. I'd love to try either a [Rose](https://www.majacraft.co.nz/?page_id=30) or a [Luna](https://www.majacraft.co.nz/?page_id=3371), as I hear spinners consistently rave about how much they love Majacraft wheels.
 
 I'd absolutely try a Jensen spinning wheel if I had the opportunity.
