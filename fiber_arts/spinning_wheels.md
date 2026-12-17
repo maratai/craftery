@@ -27,7 +27,9 @@ My second (treadle wheel (Saxony), bought for $100 USD off FaceBook Marketplace 
 ## [Ashford](https://www.ashford.co.nz/) Traveller
 ![Ashford Traveller, newly arrived and not yet set up](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-01-12-ashford-traveller.jpg?raw=true)
 
-My first treadle wheel (castle), secondhand off eBay with a *lot* of extras (lazy kate, niddy noddy, Turkish spindle, a ton of fiber). Mine's single treadle, Scotch tension. Technically "portable" but not in a casual stroll way, more like car transport. This was a *terrific* first wheel; fixing/tuning parts one by one taught me so much about how the wheel operates and how to spin, although it was a process!
+**Has gone to a new home with a fellow spinner!**
+
+This was my first treadle wheel (castle), secondhand off eBay with a *lot* of extras (lazy kate, niddy noddy, Turkish spindle, a ton of fiber). Mine's single treadle, Scotch tension. Technically "portable" but not in a casual stroll way, more like car transport. This was a *terrific* first wheel; fixing/tuning parts one by one taught me so much about how the wheel operates and how to spin, although it was a process!
 
 - Weight: 15 lbs.
 - Ratios: 5.5:1, 10:1, 14:1
@@ -35,8 +37,6 @@ My first treadle wheel (castle), secondhand off eBay with a *lot* of extras (laz
 The nice thing about Ashford wheels is that they are still in production and incredibly common, so getting replacement parts is straightforward. As someone who's been spinning for under a year, I think of Ashfords as the sturdy, reliable Honda Civics of the treadle wheel world. They may not be "glamorous," but they are delightfully reliable.
 
 I have spun everything from cotton to wool to silk blends to ramie on this despite being stuck at ~6:1 as a spinning ratio for, probably, user error reasons; I can't get the wheel to "behave" for me on the faster ratios. (I treadle like the wind!)
-
-This is likely to be a local-friends loaner wheel in that I think she's a great teacher, and she's the wheel I've used the longest (including the n00b troubleshooting) and can help most with.
 
 ## [Athena Capricorn](https://www.athenaspinning.com/wheels)
 ![Athena Capricorn](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-01-12-athena.jpg?raw=true)\
@@ -67,8 +67,7 @@ Folding single treadle wheel, Scotch tension; bought secondhand as they are out 
 
 This would have made me cry as a first wheel, but after ~nine months of spinning experience, it's *superb* for wool blends and plying, and I've just skilled up enough to spin silk on it. I'm so grateful to the seller (I bought this secondhand as these are no longer in production). In terms of footprint, while this isn't super portable, it can be toted around the house and folded up for storage, and it can travel in a car no problem. It has a much narrower footprint than e.g. the Ashford Traveller, which is also nice.
 
-I have a **WooLee Winder** on order for this; sadly, the LWS Autowinder isn't compatible with the Scotch tension version of this wheel although I've been curious about WooLee winders anyway.
-
+I have a **WooLee Winder** for this, although I'm currently using the "regular" sliding-hook flyer while I experiment with take-up!
 - Weight: 16 lbs.
 - Dimensions: 12" W x 21" D x 31" H
 - Ratios: 6.5:1, 9.5:1, 15:1.
@@ -97,13 +96,13 @@ I lucked into a secondhand example on eBay sold by a spinner who packed it with 
 
 Double-treadle castle wheel, "Scotch tension" - there is not a conventional brake band for the bobbin, but a screw/spring/block assembly that carries out the same function and means that you don't have to reset from zero each time you change the bobbin. Takeup varies from almost nothing to aggressive, although adjusting this requires a light touch as the brake knob, once engaged, is sensitive to small fractions of a turn.
 
-I adore the open-hook orifice and peg (vs. hook or loop) design on the flyer, ditto the magnetic flyer head. This may be one of my favorite *flyer designs* alongside that of the Pocket Wheel. The modular flyer is easy to switch out.
+I adore the open-hook orifice and peg (vs. hook or loop) design on the flyer, ditto the magnetic flyer head. This may be one of my favorite *flyer designs* alongside that of the Pocket Wheel. The modular flyer is easy to switch out. The tube orifice is terrific for fine spinning as well.
 
-This is the heaviest wheel I own, but the footprint is not *that* much larger than that of e.g. the Ashford Traveller.
+This is the heaviest wheel I own, but the footprint is not *that* much larger than that of an Ashford Traveller.
 
 - Weight: 25 lbs.
 - Dimensions: 24" W x 12" D x 32" H
-- Ratios: 1:3.5 to 1:21 on the regular flyer. The [Spinolution *Monarch*](https://www.spinolution.com/monarch) (the updated/current version of this wheel) goes up to 1:73 on the 4A accelerated flyer (yes, I've verified this empirically!), which I use for silk or cotton when spinning very fine. Spinolution informed me that accessories for the Monarch are compatible with the Mach III; I have installed a 4A accelerated flyer with a [SpinPerfect](https://spinperfect.com/collections/spinperfect-for-spinolution) [PaulyWinder](https://spinperfect.com/products/spinperfect-paulywinder-gearless-automatic-yarn-winding-flyer?variant=39868600909937) and I love them both! I've installed the larger PaulyWinder I also ordered on the "regular" flyer.
+- Ratios: 1:3.5 to 1:21 on the regular flyer. The [Spinolution *Monarch*](https://www.spinolution.com/monarch) (the updated/current version of this wheel) goes up to 1:73 on the 4A accelerated flyer (yes, I've verified this empirically!), which I use for silk or silk blends, or cotton when spinning very fine. Spinolution informed me that accessories for the Monarch are compatible with the Mach III; I have installed a 4A accelerated flyer with a [SpinPerfect](https://spinperfect.com/collections/spinperfect-for-spinolution) [PaulyWinder](https://spinperfect.com/products/spinperfect-paulywinder-gearless-automatic-yarn-winding-flyer?variant=39868600909937) and I love them both! I've installed the larger PaulyWinder I also ordered on the "regular" flyer.
 - NOTE: Spinolution has an official [ratio guide](https://www.spinolution.com/ratios). Additionally, [Spry Whimsy](https://www.sprywhimsy.com) has a guide to [Finding Ratios on Spinolution Wheels](https://www.youtube.com/watch?v=cyGcjBC6HBc) (YouTube) that's very helpful as the Spinolution flyers have changed over time so finding the correct (online) guide for your particular whorl(s) can be tricky.
 - Not "easily" portable, but 25 lbs. plus the travel kit (wheels!) makes this something one can readily wheel around the house. My Saori WX60 floor loom folds and is 30 lbs., and on a non-bad day I can manage that fine.
 - The toe-based double treadle action is unusual (and is probably a YMMV; I would try before buying if that's possible) but the action is incredibly gentle and responsive. I could "single treadle" with one foot on a slower ratio if I felt like it.
