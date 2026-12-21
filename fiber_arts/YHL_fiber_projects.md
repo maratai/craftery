@@ -51,13 +51,13 @@ My catten Cloud died in November 2026.
 ![Cloud](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-08-catten.jpg?raw=true)\
 This pic was from October 2026. I wrote a [Catten Song (mp3, instrumental, a hair above one minute)](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/catten_song.mp3) for her.
 
-![Cloud scarf](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-18-cloudknit-03.jpg?raw=true)
+![Cloud scarf](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-18-cloudknit-03.jpg?raw=true)\
 The completed memorial scarf, whose handspun yarn was partly spun from Cloud's floof along with undyed tussah silk. I loosely followed one of the pattern motifs from *Japanese Knitting Stitch Bible*, but there are many errors. I just improvised fixes and continued; the point wasn't technically beautiful knitting. (It was very hard to read a chart when one is crying, who knew?)
 
-![Cloudknit blocked](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-18-cloudknit-05.jpg?raw=true)
+![Cloudknit blocked](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-18-cloudknit-05.jpg?raw=true)\
 Here it is blocked and drying in the back yard, at the corner of the house where Cloud liked to loaf vigilantly or snooze (the same one in the photo above with the plushie).
 
-![Cloudknit close-up](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-18-cloudknit-04.jpg?raw=true)
+![Cloudknit close-up](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-18-cloudknit-04.jpg?raw=true)\
 Close-up.
 
 ![Cloudspun](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-01-cloudspun.jpg?raw=true)\
@@ -68,7 +68,7 @@ Here the yarn is drying hung on a rose bush (I know, I know) at the corner of th
 ![Cloudspun WIP](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-11-29-catspinning.jpg?raw=true)\
 You can see the more "grey"-toned floof sticking out, a bit.
 
-![Cloudspun](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-18-cloudknit-02.jpg?raw=true)
+![Cloudspun](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-18-cloudknit-02.jpg?raw=true)\
 Another view of rogue floof in the scarf!
 
 ![Cloudknitting](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-07-knitting.jpg?raw=true)\
