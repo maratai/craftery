@@ -27,14 +27,23 @@ Camel Cashmere Silk blend from [IxCheL Fibre and Yarns](https://ixchel.com.au), 
 
 ![IxChel spinning](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-11-07-ixchel.jpg?raw=true)
 
-# Camel/Silk Blend in "Carnival" from Greenwood Fiberworks: Spinning
-Blend from [Greenwood Fiberworks](https://greenwoodfiberworks.com), a beautiful early Xmas gift from my sister.
+# Night Peacock: Camel/Silk Blend in "Carnival" + Yak/Silk Blend in "Seaglass": Spinning 2-ply
+Two-ply WIP on the Louët S90; the combination is so beautiful!
+
+![two-ply](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-20-ply.jpg?raw=true)
+
+Camel/silk blend from [Greenwood Fiberworks](https://greenwoodfiberworks.com) in "Carnival," a beautiful early Xmas gift from my sister. Handspun on a Spinolution Mach III at 73:1 (4A acelerated flyer).
 
 ![Carnival handspun WIP](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-05-carnival-03.jpg?raw=true)
 
 ![Carnival fiber](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-05-carnival-01.jpg?raw=true)
 
 ![Carnival fiber](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-05-carnival-02.jpg?raw=true)
+
+Yak/silk blend from [Greenwood Fiberworks](https://greenwoodfiberworks.com) in "Seaglass," which I bought for myself, on left; on the right is "Carnival" in camel/silk. Handspun on a Spinolution Mach III at 73:1 (4A accelerated flyer).
+
+![two singles](https://github.com/maratai/craftery/blob/main/fiber_arts/fiber_arts_images/2026-12-20-yarn.jpg?raw=true)
+
 
 # Cloudspun: Memorial Spinning, Knitting
 My catten Cloud died in November 2026.
