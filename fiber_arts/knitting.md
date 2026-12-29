@@ -6,6 +6,10 @@ I can't believe I'm attempting again to learn knitting but here goes.
 - Clover Takumi interchangeable circular knitting needle set. I like the feel of bamboo; these are fine at my beginner skill level.
 - Lykke Driftwood straight knitting needles in Some Size. I unironically like straight needles since I like knitting basic rectangles!
 
+# Books/Wishlist to Investigate
+- Japanese knitting stitch dictionaries generally. (I have one but can't remember the title offhand, will update.)
+- June Hemmons Hiatt. *The Principles of Knitting*. Got this out of the library and liked it a lot; would like to obtain my own copy, down the line.
+
 # Tools/Wishlist to Investigate
 - [DyakCraft "Camo" double pointed needles](https://www.dyakcraft.com/shop/p/camo-dpns). I'm looking at 5" in size 0 or size 2, but these may be a little too luxe for a beginning knitter still figuring out what he wants!
 - [HiyaHiya 6" Sharp double pointed needles](https://paradisefibers.com/products/copy-of-xhiyahiya-sharp-steel-double-pointed-needles-6). I'm looking at a set in size 0 for knitting gloves?
