@@ -2,6 +2,7 @@
 I can't believe I'm attempting again to learn knitting but here goes.
 
 # Tools/Wishlist to Investigate
+- [DyakCraft "Camo" double pointed needles](https://www.dyakcraft.com/shop/p/camo-dpns). I'm looking at 5" in size 0 or size 2, but these may be a little too luxe for a beginning knitter still figuring out what he wants!
 - [HiyaHiya 6" Sharp double pointed needles](https://paradisefibers.com/products/copy-of-xhiyahiya-sharp-steel-double-pointed-needles-6). I'm looking at a set in size 0 for knitting gloves?
 
 # Brioche Stitch
