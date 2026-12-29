@@ -4,6 +4,7 @@ I can't believe I'm attempting again to learn knitting but here goes.
 # Tools/Wishlist to Investigate
 - [DyakCraft "Camo" double pointed needles](https://www.dyakcraft.com/shop/p/camo-dpns). I'm looking at 5" in size 0 or size 2, but these may be a little too luxe for a beginning knitter still figuring out what he wants!
 - [HiyaHiya 6" Sharp double pointed needles](https://paradisefibers.com/products/copy-of-xhiyahiya-sharp-steel-double-pointed-needles-6). I'm looking at a set in size 0 for knitting gloves?
+- [Stanwood Amish-Style Tabletop Yarn Swift](https://stanwoodbrands.com/products/stanwood-needlecraft-amish-style-tabletop-wooden-yarn-swift-2-5-6-ft). I own a more "budget" swift but an upgrade might be nice!
 - [Stanwood Yarn Meter Counter](https://stanwoodbrands.com/products/stanwood-needlecraft-yarn-counter-meterage-yardage-meter). I'm a handspinner so...
 
 # Brioche Stitch
