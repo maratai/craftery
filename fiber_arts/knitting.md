@@ -2,7 +2,7 @@
 I can't believe I'm attempting again to learn knitting but here goes.
 
 # Tools/Wishlist to Investigate
-- [HiyaHiya 6" Sharp double pointed needles](https://paradisefibers.com/products/copy-of-xhiyahiya-sharp-steel-double-pointed-needles-6).
+- [HiyaHiya 6" Sharp double pointed needles](https://paradisefibers.com/products/copy-of-xhiyahiya-sharp-steel-double-pointed-needles-6). I'm looking at a set in size 0 for knitting gloves?
 
 # Brioche Stitch
 - [How to knit the Brioche Stitch for beginners](https://nimble-needles.com/stitches/how-to-knit-the-brioche-stitch/) (with video tutorials).
