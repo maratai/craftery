@@ -1,6 +1,9 @@
 # Knitting
 I can't believe I'm attempting again to learn knitting but here goes.
 
+# Books I actually have
+(more tk)
+
 # Tools I actually have
 - Addi Turbo/Addi Rocket fixed circular knitting needles in sizes 0-3.
 - Clover Takumi interchangeable circular knitting needle set. I like the feel of bamboo; these are fine at my beginner skill level.
