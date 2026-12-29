@@ -6,3 +6,6 @@ I can't believe I'm attempting again to learn knitting but here goes.
 - [How to knit two-color brioche stitch](https://www.thesprucecrafts.com/knit-two-color-brioche-stitch-2116362) (The Spruce Crafts). Great photographs illustrating the process. (I find videos hard to follow sometimes.)
 - [Jedao Gloves pattern by Ursula Georges](https://www.ravelry.com/patterns/library/jedao-gloves) (free pattern on Ravelry).
 - [Tutorial: a two-color cast-on](https://www.lavisch.com/site/two-color-cast-on/) (La Visch Designs). An alternative to the Italian/brioche two-color cast-on. This was the one I had the best luck with as a beginner.
+
+# just for joy
+- [I was unknowingly working on a 35 foot long blanket](https://www.reddit.com/r/knitting/comments/1vhl4zw/i_was_unknowingly_working_on_a_35_foot_long/) (r/knitting). I laugh-cried in sympathy/solidarity.
