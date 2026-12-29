@@ -1,6 +1,9 @@
 # Knitting
 I can't believe I'm attempting again to learn knitting but here goes.
 
+# Tools/Wishlist to Investigate
+- [HiyaHiya 6" Sharp double pointed needles](https://paradisefibers.com/products/copy-of-xhiyahiya-sharp-steel-double-pointed-needles-6).
+
 # Brioche Stitch
 - [How to knit the Brioche Stitch for beginners](https://nimble-needles.com/stitches/how-to-knit-the-brioche-stitch/) (with video tutorials).
 - [How to knit two-color brioche stitch](https://www.thesprucecrafts.com/knit-two-color-brioche-stitch-2116362) (The Spruce Crafts). Great photographs illustrating the process. (I find videos hard to follow sometimes.)
