@@ -54,10 +54,13 @@ At this point in time, the lace shawls are more aspirational than anything else.
 - Nim Teasdale. [Chromatella](https://www.ravelry.com/patterns/library/chromatella) (Ravelry). Semicircular shawl.
 - Nim Teasdale. [Lothlorien](https://www.ravelry.com/patterns/library/lothlorien-6) (Ravelry, owned courtesy of my sister!). Lace shawl.
 - Nim Teasdale. [Lyonesse](https://www.ravelry.com/patterns/library/lyonesse-2) (Ravelry). Lace shawl.
-- Nim Teasdale. [The Peacock's Tale](https://www.ravelry.com/patterns/library/the-peacocks-tale). Lace shawl.
-- Nim Teasdale. [Penumbral](https://www.ravelry.com/patterns/library/penumbral). Semicircular shawl.
-- Nim Teasdale. [Phoenicia](https://www.ravelry.com/patterns/library/phoenicia-2). Lace shawl.
+- Nim Teasdale. [The Peacock's Tale](https://www.ravelry.com/patterns/library/the-peacocks-tale) (Ravelry). Lace shawl.
+- Nim Teasdale. [Penumbral](https://www.ravelry.com/patterns/library/penumbral) (Ravelry). Semicircular shawl.
+- Nim Teasdale. [Phoenicia](https://www.ravelry.com/patterns/library/phoenicia-2) (Ravelry). Lace shawl.
+- Nim Teasdale. [Radiata](https://www.ravelry.com/patterns/library/radiata) (Ravelry). Lace shawl.
 - Nim Teasdale. [Sirensong](https://www.ravelry.com/patterns/library/sirensong) (Ravelry). Lace shawl.
+- Nim Teasdale. [Three Wishes](https://www.ravelry.com/patterns/library/three-wishes-6) (Ravelry). Top-down crescent shawl.
+- Nim Teasdale. [Whirlwind Romance](https://www.ravelry.com/patterns/library/whirlwind-romance-2) (Ravelry). Lace shawl.
 - Nim Teasdale. [Wildfire](https://www.ravelry.com/patterns/library/wildfire-3) (Ravelry). Lace shawl.
 
 # Tools/Wishlist to Investigate
