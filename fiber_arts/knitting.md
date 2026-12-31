@@ -17,15 +17,18 @@ I can't believe I'm attempting again to learn knitting but here goes.
 At this point in time, the lace shawls are more aspirational than anything else.
 
 ## Gloves and Mitts
+- Cello Knits. [Rosehip](https://www.ravelry.com/patterns/library/rosehip-4) (Ravelry). Fingerless gloves/mitts.
 - Heather Dwyer. [J. Crew Style Mitts](https://www.ravelry.com/patterns/library/j-crew-style-mitts) (Ravelry, free pattern).
 - Janis Frank. [Autumn Leaf Half Gloves](https://www.ravelry.com/patterns/library/autumn-leaf-half-gloves) (Ravelry).
 - Natalia Gilmore. [Fingerless Gloves on Straight Needles](https://www.ravelry.com/patterns/library/fingerless-gloves-on-straight-needles-2) (Ravelry).
 - Elfie Haas. [Califourchon](https://www.ravelry.com/patterns/library/califourchon). Fingerless gloves/mitts.
 - Erica Heusser. [Outfoxed Mitts](https://www.ravelry.com/patterns/library/outfoxed-mitts) (Ravelry).
+- Maria Hytti. [Eryn Lasgalen Glovelettes](https://www.ravelry.com/patterns/library/eryn-lasgalen-glovelettes) (Ravelry, free pattern).
 - Alesia Krau. [Paw Prints in Snow](https://www.ravelry.com/patterns/library/paw-prints-in-snow) (Ravelry). Fingerless gloves/mitts.
 - Shara Made. [Sideways Gloves 4-ply](https://www.ravelry.com/patterns/library/sideways-gloves-4-ply) (Ravelry, free pattern).
 - Lina Olofsson. [PULS - Fingerless Mitts - No 16](https://www.ravelry.com/patterns/library/puls---fingerless-mitts---no-16) (Ravelry).
 - Sybil R. [All Fingers and Thumbs](https://www.ravelry.com/patterns/library/all-fingers-and-thumbs) (Ravelry, free pattern available). Gloves.
+- Myria Resneck. [Bistro](https://www.ravelry.com/patterns/library/bistro) (Ravelry). Fingerless gloves.
 - Kari Stevens. [Victorian Lace Gloves](https://www.ravelry.com/patterns/library/victorian-lace-gloves) (Ravelry).
 - Holly Terrell. [Swan Maiden Mitts](https://www.ravelry.com/patterns/library/swan-maiden-mitts) (Ravelry, free pattern).
 - Amy van de Laar. [Greenery Mitts](https://www.ravelry.com/patterns/library/greenery-mitts).
@@ -36,7 +39,8 @@ At this point in time, the lace shawls are more aspirational than anything else.
 ## Miscellaneous and Other
 - Mary Triplett. [The Star](https://www.ravelry.com/patterns/library/the-star-2) (Ravelry). Lace doily.
 
-## Scarves
+## Scarves and Stoles
+- Nim Teasdale. [Plan Bee](https://www.ravelry.com/patterns/library/plan-bee) (Ravelry). Gradient scarf or stole.
 - Mary Triplett. [Fashionably Lace](https://www.ravelry.com/patterns/library/fashionably-lace) (Ravelry). Lace scarf.
 - Mary Triplett. [Lazy Cable](https://www.ravelry.com/patterns/library/lazy-cable) (Ravelry). Cable scarf.
 
