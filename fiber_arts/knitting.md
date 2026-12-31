@@ -41,6 +41,7 @@ At this point in time, the lace shawls are more aspirational than anything else.
 
 ## Scarves and Stoles
 - Nim Teasdale. [Alchemilla Stole](https://www.ravelry.com/patterns/library/alchemilla-stole) (Ravelry).
+- Nim Teasdale. [Phoenicia Stole](https://www.ravelry.com/patterns/library/phoenicia-stole) (Ravelry).
 - Nim Teasdale. [Plan Bee](https://www.ravelry.com/patterns/library/plan-bee) (Ravelry). Gradient scarf or stole.
 - Nim Teasdale. [The Sea Stole My Heart](https://www.ravelry.com/patterns/library/the-sea-stole-my-heart) (Ravelry). Lace stole/scarf.
 - Mary Triplett. [Fashionably Lace](https://www.ravelry.com/patterns/library/fashionably-lace) (Ravelry). Lace scarf.
