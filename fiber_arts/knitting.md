@@ -14,7 +14,11 @@ I can't believe I'm attempting again to learn knitting but here goes.
 - June Hemmons Hiatt. *The Principles of Knitting*. Got this out of the library and liked it a lot; would like to obtain my own copy, down the line.
 
 # Knitting Patterns/Wishlist to Investigate
+- Anne-Lise Maigaard and Nim Teasdale. [Wild Swan](https://www.ravelry.com/patterns/library/wild-swan) (Ravelry). Lace shawl.
+- Nim Teasdale. [Lothlorien](https://www.ravelry.com/patterns/library/lothlorien-6) (Ravelry, owned). Lace Shawl.
 - Mary Triplett. [Fashionably Lace](https://www.ravelry.com/patterns/library/fashionably-lace) (Ravelry). Lace scarf.
+- Mary Triplett. [Lazy Cable](https://www.ravelry.com/patterns/library/lazy-cable) (Ravelry). Cable scarf.
+- Mary Triplett. [The Star](https://www.ravelry.com/patterns/library/the-star-2) (Ravelry). Lace doily.
 
 # Tools/Wishlist to Investigate
 - [DyakCraft "Camo" double pointed needles](https://www.dyakcraft.com/shop/p/camo-dpns). I'm looking at 5" in size 0 or size 2, but these may be a little too luxe for a beginning knitter still figuring out what he wants!
