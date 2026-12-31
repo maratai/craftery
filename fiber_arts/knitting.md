@@ -14,8 +14,13 @@ I can't believe I'm attempting again to learn knitting but here goes.
 - June Hemmons Hiatt. *The Principles of Knitting*. Got this out of the library and liked it a lot; would like to obtain my own copy, down the line.
 
 # Knitting Patterns/Wishlist to Investigate
+At this point in time, the lace shawls are more aspirational than anything else.
+
 - Anne-Lise Maigaard and Nim Teasdale. [Wild Swan](https://www.ravelry.com/patterns/library/wild-swan) (Ravelry). Lace shawl.
-- Nim Teasdale. [Lothlorien](https://www.ravelry.com/patterns/library/lothlorien-6) (Ravelry, owned). Lace Shawl.
+- Nim Teasdale. [Brécilien](https://www.ravelry.com/patterns/library/brecilien) (Ravelry, owned courtesy of my sister!). Lace shawl, my current aspirational project.
+- Nim Teasdale. [Lothlorien](https://www.ravelry.com/patterns/library/lothlorien-6) (Ravelry, owned courtesy of my sister!). Lace shawl.
+- Nim Teasdale. [Lyonesse](https://www.ravelry.com/patterns/library/lyonesse-2) (Ravelry). Lace shawl.
+- Nim Teasdale. [Sirensong](https://www.ravelry.com/patterns/library/sirensong) (Ravelry). Lace shawl.
 - Mary Triplett. [Fashionably Lace](https://www.ravelry.com/patterns/library/fashionably-lace) (Ravelry). Lace scarf.
 - Mary Triplett. [Lazy Cable](https://www.ravelry.com/patterns/library/lazy-cable) (Ravelry). Cable scarf.
 - Mary Triplett. [The Star](https://www.ravelry.com/patterns/library/the-star-2) (Ravelry). Lace doily.
