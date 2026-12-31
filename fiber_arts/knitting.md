@@ -16,7 +16,9 @@ I can't believe I'm attempting again to learn knitting but here goes.
 # Knitting Patterns/Wishlist to Investigate
 At this point in time, the lace shawls are more aspirational than anything else.
 
+- Shara Made. [Sideways Gloves 4-ply](https://www.ravelry.com/patterns/library/sideways-gloves-4-ply) (Ravelry, free pattern).
 - Anne-Lise Maigaard and Nim Teasdale. [Wild Swan](https://www.ravelry.com/patterns/library/wild-swan) (Ravelry). Lace shawl.
+- Susan Pandorf. [Evenstar Shawl](https://www.ravelry.com/patterns/library/evenstar-shawl) (Ravelry, owned from an earlier account). Lace shawl.
 - Nim Teasdale. [Brécilien](https://www.ravelry.com/patterns/library/brecilien) (Ravelry, owned courtesy of my sister!). Lace shawl, my current aspirational project.
 - Nim Teasdale. [Lothlorien](https://www.ravelry.com/patterns/library/lothlorien-6) (Ravelry, owned courtesy of my sister!). Lace shawl.
 - Nim Teasdale. [Lyonesse](https://www.ravelry.com/patterns/library/lyonesse-2) (Ravelry). Lace shawl.
@@ -24,6 +26,8 @@ At this point in time, the lace shawls are more aspirational than anything else.
 - Mary Triplett. [Fashionably Lace](https://www.ravelry.com/patterns/library/fashionably-lace) (Ravelry). Lace scarf.
 - Mary Triplett. [Lazy Cable](https://www.ravelry.com/patterns/library/lazy-cable) (Ravelry). Cable scarf.
 - Mary Triplett. [The Star](https://www.ravelry.com/patterns/library/the-star-2) (Ravelry). Lace doily.
+- Christine Watson. [Back Hand Fingerless Gloves](https://www.ravelry.com/patterns/library/back-hand-fingerless-gloves) (Ravelry, free pattern).
+- Ursula Whitcher. [Jedao Gloves pattern by Ursula Georges](https://www.ravelry.com/patterns/library/jedao-gloves) (free pattern on Ravelry).
 
 # Tools/Wishlist to Investigate
 - [DyakCraft "Camo" double pointed needles](https://www.dyakcraft.com/shop/p/camo-dpns). I'm looking at 5" in size 0 or size 2, but these may be a little too luxe for a beginning knitter still figuring out what he wants!
@@ -34,7 +38,6 @@ At this point in time, the lace shawls are more aspirational than anything else.
 # Brioche Stitch
 - [How to knit the Brioche Stitch for beginners](https://nimble-needles.com/stitches/how-to-knit-the-brioche-stitch/) (with video tutorials).
 - [How to knit two-color brioche stitch](https://www.thesprucecrafts.com/knit-two-color-brioche-stitch-2116362) (The Spruce Crafts). Great photographs illustrating the process. (I find videos hard to follow sometimes.)
-- [Jedao Gloves pattern by Ursula Georges](https://www.ravelry.com/patterns/library/jedao-gloves) (free pattern on Ravelry).
 - [Tutorial: a two-color cast-on](https://www.lavisch.com/site/two-color-cast-on/) (La Visch Designs). An alternative to the Italian/brioche two-color cast-on. This was the one I had the best luck with as a beginner.
 
 # just for joy
