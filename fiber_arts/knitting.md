@@ -40,7 +40,9 @@ At this point in time, the lace shawls are more aspirational than anything else.
 - Mary Triplett. [The Star](https://www.ravelry.com/patterns/library/the-star-2) (Ravelry). Lace doily.
 
 ## Scarves and Stoles
+- Nim Teasdale. [Alchemilla Stole](https://www.ravelry.com/patterns/library/alchemilla-stole) (Ravelry).
 - Nim Teasdale. [Plan Bee](https://www.ravelry.com/patterns/library/plan-bee) (Ravelry). Gradient scarf or stole.
+- Nim Teasdale. [The Sea Stole My Heart](https://www.ravelry.com/patterns/library/the-sea-stole-my-heart) (Ravelry). Lace stole/scarf.
 - Mary Triplett. [Fashionably Lace](https://www.ravelry.com/patterns/library/fashionably-lace) (Ravelry). Lace scarf.
 - Mary Triplett. [Lazy Cable](https://www.ravelry.com/patterns/library/lazy-cable) (Ravelry). Cable scarf.
 
