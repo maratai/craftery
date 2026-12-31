@@ -52,6 +52,7 @@ At this point in time, the lace shawls are more aspirational than anything else.
 - Susan Pandorf. [Evenstar Shawl](https://www.ravelry.com/patterns/library/evenstar-shawl) (Ravelry, owned from an earlier account). Lace shawl.
 - Nim Teasdale. [Brécilien](https://www.ravelry.com/patterns/library/brecilien) (Ravelry, owned courtesy of my sister!). Lace shawl, my current aspirational project.
 - Nim Teasdale. [Chromatella](https://www.ravelry.com/patterns/library/chromatella) (Ravelry). Semicircular shawl.
+- Nim Teasdale. [Draconis](https://www.ravelry.com/patterns/library/draconis) (Ravelry). Semicircular lace shawl.
 - Nim Teasdale. [Lothlorien](https://www.ravelry.com/patterns/library/lothlorien-6) (Ravelry, owned courtesy of my sister!). Lace shawl.
 - Nim Teasdale. [Lyonesse](https://www.ravelry.com/patterns/library/lyonesse-2) (Ravelry). Lace shawl.
 - Nim Teasdale. [The Peacock's Tale](https://www.ravelry.com/patterns/library/the-peacocks-tale) (Ravelry). Lace shawl.
