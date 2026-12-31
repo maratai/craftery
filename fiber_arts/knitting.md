@@ -17,11 +17,18 @@ I can't believe I'm attempting again to learn knitting but here goes.
 At this point in time, the lace shawls are more aspirational than anything else.
 
 ## Gloves and Mitts
+- Heather Dwyer. [J. Crew Style Mitts](https://www.ravelry.com/patterns/library/j-crew-style-mitts) (Ravelry, free pattern).
 - Janis Frank. [Autumn Leaf Half Gloves](https://www.ravelry.com/patterns/library/autumn-leaf-half-gloves) (Ravelry).
 - Natalia Gilmore. [Fingerless Gloves on Straight Needles](https://www.ravelry.com/patterns/library/fingerless-gloves-on-straight-needles-2) (Ravelry).
-- Erica Heusser. [Outfoxed Mitts](https://www.ravelry.com/patterns/library/outfoxed-mitts).
+- Elfie Haas. [Califourchon](https://www.ravelry.com/patterns/library/califourchon). Fingerless gloves/mitts.
+- Erica Heusser. [Outfoxed Mitts](https://www.ravelry.com/patterns/library/outfoxed-mitts) (Ravelry).
+- Alesia Krau. [Paw Prints in Snow](https://www.ravelry.com/patterns/library/paw-prints-in-snow) (Ravelry). Fingerless gloves/mitts.
 - Shara Made. [Sideways Gloves 4-ply](https://www.ravelry.com/patterns/library/sideways-gloves-4-ply) (Ravelry, free pattern).
+- Lina Olofsson. [PULS - Fingerless Mitts - No 16](https://www.ravelry.com/patterns/library/puls---fingerless-mitts---no-16) (Ravelry).
 - Sybil R. [All Fingers and Thumbs](https://www.ravelry.com/patterns/library/all-fingers-and-thumbs) (Ravelry, free pattern available). Gloves.
+- Kari Stevens. [Victorian Lace Gloves](https://www.ravelry.com/patterns/library/victorian-lace-gloves) (Ravelry).
+- Holly Terrell. [Swan Maiden Mitts](https://www.ravelry.com/patterns/library/swan-maiden-mitts) (Ravelry, free pattern).
+- Amy van de Laar. [Greenery Mitts](https://www.ravelry.com/patterns/library/greenery-mitts).
 - Christine Watson. [Back Hand Fingerless Gloves](https://www.ravelry.com/patterns/library/back-hand-fingerless-gloves) (Ravelry, free pattern).
 - Ursula Whitcher. [Jedao Gloves pattern by Ursula Georges](https://www.ravelry.com/patterns/library/jedao-gloves) (free pattern on Ravelry).
 - Galina Zapletnuka. [Garterly Yours Shorties](https://www.ravelry.com/patterns/library/garterly-yours-shorties) (Ravelry).
@@ -39,6 +46,7 @@ At this point in time, the lace shawls are more aspirational than anything else.
 - Nim Teasdale. [Brécilien](https://www.ravelry.com/patterns/library/brecilien) (Ravelry, owned courtesy of my sister!). Lace shawl, my current aspirational project.
 - Nim Teasdale. [Lothlorien](https://www.ravelry.com/patterns/library/lothlorien-6) (Ravelry, owned courtesy of my sister!). Lace shawl.
 - Nim Teasdale. [Lyonesse](https://www.ravelry.com/patterns/library/lyonesse-2) (Ravelry). Lace shawl.
+- Nim Teasdale. [The Peacock's Tale](https://www.ravelry.com/patterns/library/the-peacocks-tale). Lace shawl.
 - Nim Teasdale. [Sirensong](https://www.ravelry.com/patterns/library/sirensong) (Ravelry). Lace shawl.
 
 # Tools/Wishlist to Investigate
