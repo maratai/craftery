@@ -14,7 +14,7 @@ I can't believe I'm attempting again to learn knitting but here goes.
 - June Hemmons Hiatt. *The Principles of Knitting*. Got this out of the library and liked it a lot; would like to obtain my own copy, down the line.
 
 # Knitting Patterns/Wishlist to Investigate
-At this point in time, the lace shawls are more aspirational than anything else.
+At this point in time, the lace shawls are more aspirational than anything else. I'm a slow knitter and it's not my primary fiber hobby, but I like having the links for reference.
 
 ## Gloves and Mitts
 - Cello Knits. [Rosehip](https://www.ravelry.com/patterns/library/rosehip-4) (Ravelry). Fingerless gloves/mitts.
