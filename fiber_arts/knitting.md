@@ -17,11 +17,14 @@ I can't believe I'm attempting again to learn knitting but here goes.
 At this point in time, the lace shawls are more aspirational than anything else.
 
 ## Gloves and Mitts
+- Janis Frank. [Autumn Leaf Half Gloves](https://www.ravelry.com/patterns/library/autumn-leaf-half-gloves) (Ravelry).
 - Natalia Gilmore. [Fingerless Gloves on Straight Needles](https://www.ravelry.com/patterns/library/fingerless-gloves-on-straight-needles-2) (Ravelry).
+- Erica Heusser. [Outfoxed Mitts](https://www.ravelry.com/patterns/library/outfoxed-mitts).
 - Shara Made. [Sideways Gloves 4-ply](https://www.ravelry.com/patterns/library/sideways-gloves-4-ply) (Ravelry, free pattern).
 - Sybil R. [All Fingers and Thumbs](https://www.ravelry.com/patterns/library/all-fingers-and-thumbs) (Ravelry, free pattern available). Gloves.
 - Christine Watson. [Back Hand Fingerless Gloves](https://www.ravelry.com/patterns/library/back-hand-fingerless-gloves) (Ravelry, free pattern).
 - Ursula Whitcher. [Jedao Gloves pattern by Ursula Georges](https://www.ravelry.com/patterns/library/jedao-gloves) (free pattern on Ravelry).
+- Galina Zapletnuka. [Garterly Yours Shorties](https://www.ravelry.com/patterns/library/garterly-yours-shorties) (Ravelry).
 
 ## Miscellaneous and Other
 - Mary Triplett. [The Star](https://www.ravelry.com/patterns/library/the-star-2) (Ravelry). Lace doily.
