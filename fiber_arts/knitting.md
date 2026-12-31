@@ -33,7 +33,7 @@ At this point in time, the lace shawls are more aspirational than anything else.
 - Holly Terrell. [Swan Maiden Mitts](https://www.ravelry.com/patterns/library/swan-maiden-mitts) (Ravelry, free pattern).
 - Amy van de Laar. [Greenery Mitts](https://www.ravelry.com/patterns/library/greenery-mitts).
 - Christine Watson. [Back Hand Fingerless Gloves](https://www.ravelry.com/patterns/library/back-hand-fingerless-gloves) (Ravelry, free pattern).
-- Ursula Whitcher. [Jedao Gloves pattern by Ursula Georges](https://www.ravelry.com/patterns/library/jedao-gloves) (free pattern on Ravelry).
+- Ursula Whitcher. [Jedao Gloves pattern by Ursula Georges](https://www.ravelry.com/patterns/library/jedao-gloves) (free pattern on Ravelry). I'd love to knit this myself someday, but I don't think I've skilled up enough for brioche yet!
 - Galina Zapletnuka. [Garterly Yours Shorties](https://www.ravelry.com/patterns/library/garterly-yours-shorties) (Ravelry).
 
 ## Miscellaneous and Other
