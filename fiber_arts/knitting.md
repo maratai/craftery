@@ -17,6 +17,7 @@ I can't believe I'm attempting again to learn knitting but here goes.
 At this point in time, the lace shawls are more aspirational than anything else.
 
 ## Gloves and Mitts
+- Natalia Gilmore. [Fingerless Gloves on Straight Needles](https://www.ravelry.com/patterns/library/fingerless-gloves-on-straight-needles-2) (Ravelry).
 - Shara Made. [Sideways Gloves 4-ply](https://www.ravelry.com/patterns/library/sideways-gloves-4-ply) (Ravelry, free pattern).
 - Sybil R. [All Fingers and Thumbs](https://www.ravelry.com/patterns/library/all-fingers-and-thumbs) (Ravelry, free pattern available). Gloves.
 - Christine Watson. [Back Hand Fingerless Gloves](https://www.ravelry.com/patterns/library/back-hand-fingerless-gloves) (Ravelry, free pattern).
