@@ -55,6 +55,7 @@ At this point in time, the lace shawls are more aspirational than anything else.
 - Nim Teasdale. [Draconis](https://www.ravelry.com/patterns/library/draconis) (Ravelry). Semicircular lace shawl.
 - Nim Teasdale. [Lothlorien](https://www.ravelry.com/patterns/library/lothlorien-6) (Ravelry, owned courtesy of my sister!). Lace shawl.
 - Nim Teasdale. [Lyonesse](https://www.ravelry.com/patterns/library/lyonesse-2) (Ravelry). Lace shawl.
+- Nim Teasdale. [Miramis](https://www.ravelry.com/patterns/library/miramis-2) (Ravelry). Crescent shawl.
 - Nim Teasdale. [The Peacock's Tale](https://www.ravelry.com/patterns/library/the-peacocks-tale) (Ravelry). Lace shawl.
 - Nim Teasdale. [Penumbral](https://www.ravelry.com/patterns/library/penumbral) (Ravelry). Semicircular shawl.
 - Nim Teasdale. [Phoenicia](https://www.ravelry.com/patterns/library/phoenicia-2) (Ravelry). Lace shawl.
