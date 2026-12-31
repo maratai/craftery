@@ -48,10 +48,14 @@ At this point in time, the lace shawls are more aspirational than anything else.
 - Anne-Lise Maigaard and Nim Teasdale. [Wild Swan](https://www.ravelry.com/patterns/library/wild-swan) (Ravelry). Lace shawl.
 - Susan Pandorf. [Evenstar Shawl](https://www.ravelry.com/patterns/library/evenstar-shawl) (Ravelry, owned from an earlier account). Lace shawl.
 - Nim Teasdale. [Brécilien](https://www.ravelry.com/patterns/library/brecilien) (Ravelry, owned courtesy of my sister!). Lace shawl, my current aspirational project.
+- Nim Teasdale. [Chromatella](https://www.ravelry.com/patterns/library/chromatella) (Ravelry). Semicircular shawl.
 - Nim Teasdale. [Lothlorien](https://www.ravelry.com/patterns/library/lothlorien-6) (Ravelry, owned courtesy of my sister!). Lace shawl.
 - Nim Teasdale. [Lyonesse](https://www.ravelry.com/patterns/library/lyonesse-2) (Ravelry). Lace shawl.
 - Nim Teasdale. [The Peacock's Tale](https://www.ravelry.com/patterns/library/the-peacocks-tale). Lace shawl.
+- Nim Teasdale. [Penumbral](https://www.ravelry.com/patterns/library/penumbral). Semicircular shawl.
+- Nim Teasdale. [Phoenicia](https://www.ravelry.com/patterns/library/phoenicia-2). Lace shawl.
 - Nim Teasdale. [Sirensong](https://www.ravelry.com/patterns/library/sirensong) (Ravelry). Lace shawl.
+- Nim Teasdale. [Wildfire](https://www.ravelry.com/patterns/library/wildfire-3) (Ravelry). Lace shawl.
 
 # Tools/Wishlist to Investigate
 - [DyakCraft "Camo" double pointed needles](https://www.dyakcraft.com/shop/p/camo-dpns). I'm looking at 5" in size 0 or size 2, but these may be a little too luxe for a beginning knitter still figuring out what he wants!
