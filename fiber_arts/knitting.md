@@ -39,6 +39,7 @@ At this point in time, the lace shawls are more aspirational than anything else.
 - Erica Heusser. [Outfoxed Mitts](https://www.ravelry.com/patterns/library/outfoxed-mitts) (Ravelry).
 - Maria Hytti. [Eryn Lasgalen Glovelettes](https://www.ravelry.com/patterns/library/eryn-lasgalen-glovelettes) (Ravelry, free pattern).
 - Alesia Krau. [Paw Prints in Snow](https://www.ravelry.com/patterns/library/paw-prints-in-snow) (Ravelry). Fingerless gloves/mitts.
+- Judy Lamb. [Cable Accent Gloves](https://www.ravelry.com/patterns/library/cable-accent-gloves) (Ravelry, free pattern).
 - Shara Made. [Sideways Gloves 4-ply](https://www.ravelry.com/patterns/library/sideways-gloves-4-ply) (Ravelry, free pattern).
 - Kyoko Nakayoshi. [Forest Gloves](https://www.ravelry.com/patterns/library/forest-gloves) (Ravelry).
 - Lina Olofsson. [PULS - Fingerless Mitts - No 16](https://www.ravelry.com/patterns/library/puls---fingerless-mitts---no-16) (Ravelry).
