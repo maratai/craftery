@@ -46,6 +46,7 @@ At this point in time, the lace shawls are more aspirational than anything else.
 - Judy Lamb. [Cable Accent Gloves](https://www.ravelry.com/patterns/library/cable-accent-gloves) (Ravelry, free pattern).
 - Shara Made. [Sideways Gloves 4-ply](https://www.ravelry.com/patterns/library/sideways-gloves-4-ply) (Ravelry, free pattern).
 - Kyoko Nakayoshi. [Forest Gloves](https://www.ravelry.com/patterns/library/forest-gloves) (Ravelry).
+- Cam Narayan. [Diamond Lace Panel Top Down Gloves](https://www.ravelry.com/patterns/library/diamond-lace-panel-top-down-gloves) (Ravelry, free pattern).
 - Lina Olofsson. [PULS - Fingerless Mitts - No 16](https://www.ravelry.com/patterns/library/puls---fingerless-mitts---no-16) (Ravelry).
 - Sybil R. [All Fingers and Thumbs](https://www.ravelry.com/patterns/library/all-fingers-and-thumbs) (Ravelry, free pattern available). Gloves.
 - Myria Resneck. [Bistro](https://www.ravelry.com/patterns/library/bistro) (Ravelry). Fingerless gloves.
