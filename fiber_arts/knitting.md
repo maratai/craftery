@@ -10,8 +10,13 @@ I can't believe I'm attempting again to learn knitting but here goes.
 - Lykke Driftwood straight knitting needles in Some Size. I unironically like straight needles since I like knitting basic rectangles!
 
 # Books/Wishlist to Investigate
-- Japanese knitting stitch dictionaries generally. (I have one but can't remember the title offhand, will update.)
+- Ann Budd. *The Knitter's Book of Patterns*.
+- Yoko Hatta. *Japanese Knitting Stitches from Tokyo's Kazekobo Studio: A Dictionary of 200 Stitch Patterns by Yoko Hatta*.
 - June Hemmons Hiatt. *The Principles of Knitting*. Got this out of the library and liked it a lot; would like to obtain my own copy, down the line.
+- Carol R. Noble and Galina Khmeleva. *Gossamer Webs: The History and Techniques of Orenburg Lace Shawls*.
+- Jane Sowerby. *Victorian Lace Today*.
+- Martha Waterman. *Traditional Knitted Lace Shawls*.
+- Japanese knitting stitch dictionaries generally. (I have one but can't remember the title offhand, will update.)
 
 # Knitting Patterns/Wishlist to Investigate
 At this point in time, the lace shawls are more aspirational than anything else. I'm a slow knitter and it's not my primary fiber hobby, but I like having the links for reference.
