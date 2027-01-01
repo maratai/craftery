@@ -31,6 +31,7 @@ At this point in time, the lace shawls are more aspirational than anything else.
 
 ## Gloves and Mitts
 - Cello Knits. [Rosehip](https://www.ravelry.com/patterns/library/rosehip-4) (Ravelry). Fingerless gloves/mitts.
+- Petra Breakstone. [Laces fingerless mittens](https://www.ravelry.com/patterns/library/laces-fingerless-mittens) (Ravelry).
 - Katie Campling. [Churned Butter Gloves](https://www.ravelry.com/patterns/library/churned-butter-gloves) (Ravelry).
 - Heather Dwyer. [J. Crew Style Mitts](https://www.ravelry.com/patterns/library/j-crew-style-mitts) (Ravelry, free pattern).
 - Moira Engel. [Fretless, Fingerless Lace Gloves](https://www.ravelry.com/patterns/library/fretless-fingerless-lace-gloves) (Ravelry).
