@@ -2,7 +2,7 @@
 I can't believe I'm attempting again to learn knitting but here goes.
 
 # Books I actually have
-Some of these were library booksale finds!
+Some of these were library booksale finds! Others were gifts.
 
 - Ros Badger. *Simple Knitting: 30 Quick-to-Knit Projects for Stylish Accessories*.
 - Donna Kooler. *Donna Kooler's Encyclopedia of Knitting*.
