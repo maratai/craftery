@@ -2,7 +2,15 @@
 I can't believe I'm attempting again to learn knitting but here goes.
 
 # Books I actually have
-(more tk)
+Some of these were library booksale finds!
+
+- Ros Badger. *Simple Knitting: 30 Quick-to-Knit Projects for Stylish Accessories*.
+- Donna Kooler. *Donna Kooler's Encyclopedia of Knitting*.
+- Nancy Marchant. *Knitting Fresh Brioche: Creating Two-Color Twists and Turns*. 
+- Virginia D. McGlynn. *Knitted Illustrated for Beginners and Others*.
+- Hitomi Shida. *Japanese Knitting Stitch Bible: 260 Exquisite Patterns by Hitomi Shida*. Trans. Gayle Roehm.
+- Meg Swansen, ed. *A Gathering of Lace*.
+- Vogue Magazine. *Vogue Knitting: The Ultimate Knitting Book*. 
 
 # Tools I actually have
 - Addi Turbo/Addi Rocket fixed circular knitting needles in sizes 0-3.
