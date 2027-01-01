@@ -31,14 +31,17 @@ At this point in time, the lace shawls are more aspirational than anything else.
 
 ## Gloves and Mitts
 - Cello Knits. [Rosehip](https://www.ravelry.com/patterns/library/rosehip-4) (Ravelry). Fingerless gloves/mitts.
+- Katie Campling. [Churned Butter Gloves](https://www.ravelry.com/patterns/library/churned-butter-gloves) (Ravelry).
 - Heather Dwyer. [J. Crew Style Mitts](https://www.ravelry.com/patterns/library/j-crew-style-mitts) (Ravelry, free pattern).
 - Moira Engel. [Fretless, Fingerless Lace Gloves](https://www.ravelry.com/patterns/library/fretless-fingerless-lace-gloves) (Ravelry).
 - Janis Frank. [Autumn Leaf Half Gloves](https://www.ravelry.com/patterns/library/autumn-leaf-half-gloves) (Ravelry).
 - Natalia Gilmore. [Fingerless Gloves on Straight Needles](https://www.ravelry.com/patterns/library/fingerless-gloves-on-straight-needles-2) (Ravelry).
 - Elfie Haas. [Califourchon](https://www.ravelry.com/patterns/library/califourchon). Fingerless gloves/mitts.
 - Erica Heusser. [Outfoxed Mitts](https://www.ravelry.com/patterns/library/outfoxed-mitts) (Ravelry).
+- Lisa Hoffman. [#08 Lace Panel Gloves](https://www.ravelry.com/patterns/library/08-lace-panel-gloves) (Ravelry).
 - Maria Hytti. [Eryn Lasgalen Glovelettes](https://www.ravelry.com/patterns/library/eryn-lasgalen-glovelettes) (Ravelry, free pattern).
 - Alesia Krau. [Paw Prints in Snow](https://www.ravelry.com/patterns/library/paw-prints-in-snow) (Ravelry). Fingerless gloves/mitts.
+- Monica Kullarand. [Pitsilised Gloves](https://www.ravelry.com/patterns/library/pitsilised-gloves) (Ravelry, free pattern).
 - Judy Lamb. [Cable Accent Gloves](https://www.ravelry.com/patterns/library/cable-accent-gloves) (Ravelry, free pattern).
 - Shara Made. [Sideways Gloves 4-ply](https://www.ravelry.com/patterns/library/sideways-gloves-4-ply) (Ravelry, free pattern).
 - Kyoko Nakayoshi. [Forest Gloves](https://www.ravelry.com/patterns/library/forest-gloves) (Ravelry).
